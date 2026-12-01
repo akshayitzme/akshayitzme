@@ -5,7 +5,7 @@
 <br>
 
 <p align="center">
-  🔨 Maintaining <a href="https://github.com/frappe/books">Frappe Books</a>
+  🔨 Building Awesome Things at <a href="[LYM Data](https://www.lymdata.com)">LYM Data</a>
 </p>
 
 ---
