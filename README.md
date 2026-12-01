@@ -5,7 +5,7 @@
 <br>
 
 <p align="center">
-  🔨 Building Awesome Things at <a href="[LYM Data](https://www.lymdata.com)">LYM Data</a>
+  🔨 Building Awesome Things at <a href="https://www.lymdata.com">LYM Data Labs</a>
 </p>
 
 ---
