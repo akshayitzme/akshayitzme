@@ -4,11 +4,18 @@
 
 <br>
 
-<p align="center">
-  ⚡ Building and Leading Engineering at <a href="https://www.lymdata.com">LYM Data Labs</a>
+<p>
+⚡ Currently Leading Engineering at <a href="https://www.lymdata.com">LYM Data Labs</a>
 </p>
 
----
+<p>
+🚀 Uproot Security — independently built a cross-platform MDM and co-developed a compliance auditing platform.
+</p>
+
+<p>
+🛠️ Maintained <a href="https://github.com/frappe/books">Frappe Books</a> until its retirement.
+</p>
+
 
 ## GitHub Activity
 
